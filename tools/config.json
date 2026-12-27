@@ -1,0 +1,33 @@
+{
+ "n": 5749,
+ "name": "Personal Digital Libraries Curator",
+ "function": "personal digital libraries curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#5e60ce",
+ "layout": "tree",
+ "port": 57490,
+ "defaults": [
+  48.0,
+  12.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  36.0,
+  3.6,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (personal digital library shelves)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 24 v72 M30 24 h14 v72 H30 M50 24 h14 v72 H50 M70 30 l12-4 18 68 -12 4 Z\" fill=\"none\" stroke=\"#5e60ce\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M20 102 h84\" stroke=\"#5e60ce\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
